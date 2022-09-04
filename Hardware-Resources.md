@@ -23,7 +23,12 @@ TODO
 * MCU: ESP-WROOM-32 / ESP32-D0WDQ6
 * 520KB SRAM
 * Winbond 25Q32JVSIQ 32M-bit / 4M-byte SPI Flash Memory
+* 240*320 2.8inch Resistive Touch TFT
 * ILI9341 TFT Driver
+* XPT2046 Touch Screen Controller
+* Micro SD / TF
+* Micro USB
+
 
 ### Pins
 TODO
