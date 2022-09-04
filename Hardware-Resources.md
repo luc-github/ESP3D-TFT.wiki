@@ -11,3 +11,17 @@ TODO
 ### Pins
 TODO
 ### Links
+TODO
+
+## 2.8inch ESP32-2432S028
+
+![ESP32-2432S028_1](https://user-images.githubusercontent.com/51137582/188322075-ea9b43c0-ea2a-434f-8766-47b067f97663.jpg)
+
+![ESP32-2432S028_2](https://user-images.githubusercontent.com/51137582/188322082-0d02720f-33c1-44fc-8009-39820fe085e2.jpg)
+
+### Features
+TODO
+### Pins
+TODO
+### Links
+TODO
