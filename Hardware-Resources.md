@@ -12,6 +12,7 @@
 * 480*320 3.5inch Capacitive Touch TFT ZX3D50C4832I
 * ST7796UI TFT Controller
 * FT6336 Self-Capacitive Touch Panel Controller
+* NS4168 2.5W mono class D audio power amplifier that supports I2S
 * Micro SD / TF
 * USB C
 
@@ -35,6 +36,7 @@ TODO
 * 240*320 2.8inch Resistive Touch TFT
 * ILI9341 TFT Controller
 * XPT2046 Touch Screen Controller
+* FM8002A 2.0 Watt Audio Power Amplifier
 * Micro SD / TF
 * Micro USB
 
