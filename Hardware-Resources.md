@@ -13,14 +13,18 @@ TODO
 ### Links
 TODO
 
-## 2.8inch ESP32-2432S028
+## 2.8inch ESP32-2432S028R
 
 ![ESP32-2432S028_1](https://user-images.githubusercontent.com/51137582/188322075-ea9b43c0-ea2a-434f-8766-47b067f97663.jpg)
 
 ![ESP32-2432S028_2](https://user-images.githubusercontent.com/51137582/188322082-0d02720f-33c1-44fc-8009-39820fe085e2.jpg)
 
 ### Features
-TODO
+* MCU: ESP-WROOM-32 / ESP32-D0WDQ6
+* 520KB SRAM
+* Winbond 25Q32JVSIQ 32M-bit / 4M-byte SPI Flash Memory
+* ILI9341 TFT Driver
+
 ### Pins
 TODO
 ### Links
