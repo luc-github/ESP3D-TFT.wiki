@@ -8,7 +8,7 @@
 
 ### Features
 * WT32-S3-WROVER-N8R2 MCU
-* Built-In 8MB FLash ans 2MB PSRAM
+* Built-In 8MB FLash and 2MB PSRAM
 * 480*320 3.5inch Capacitive Touch TFT ZX3D50C4832I
 * ST7796UI TFT Controller
 * FT6336 Self-Capacitive Touch Panel Controller
