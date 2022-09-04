@@ -7,11 +7,19 @@
 ![ZX3D50CE02S-USRC-4832_2](https://user-images.githubusercontent.com/51137582/188320300-39db5abb-4862-4c5c-ae45-7d72775e0688.jpg)
 
 ### Features
-TODO
+* WT32-S3-WROVER-N8R2 MCU
+* Built-In 8MB FLash ans 2MB PSRAM
+* 480*320 3.5inch Capacitive Touch TFT ZX3D50C4832I
+* ST7796UI TFT Controller
+* FT6336 Self-Capacitive Touch Panel Controller
+* Micro SD / TF
+* USB C
+
 ### Pins
 TODO
 ### Links
 TODO
+
 
 ## 2.8inch ESP32-2432S028R
 
@@ -20,15 +28,14 @@ TODO
 ![ESP32-2432S028_2](https://user-images.githubusercontent.com/51137582/188322082-0d02720f-33c1-44fc-8009-39820fe085e2.jpg)
 
 ### Features
-* MCU: ESP-WROOM-32 / ESP32-D0WDQ6
+* ESP-WROOM-32 / ESP32-D0WDQ6 MCU
 * Built-In 520KB SRAM
 * Winbond 25Q32JVSIQ 32M-bit / 4M-byte SPI Flash Memory
 * 240*320 2.8inch Resistive Touch TFT
-* ILI9341 TFT Driver
+* ILI9341 TFT Controller
 * XPT2046 Touch Screen Controller
 * Micro SD / TF
 * Micro USB
-
 
 ### Pins
 TODO
