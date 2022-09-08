@@ -17,8 +17,24 @@
 * USB C (OTG)
 
 ### Pins
-| Pin | GPIO | Description |
-| --- | ---- | ----------- |
+|ESP Pin|  GPIO   | Description |
+| ----- | ------- | ----------- |
+|   1   |  GND    |   Ground    |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
+|   2   |  GPIO04 |             |
 
 ### Links
 TODO
