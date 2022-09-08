@@ -17,7 +17,9 @@
 * USB C (OTG)
 
 ### Pins
-TODO
+| Pin | GPIO | Description |
+| --- | ---- | ----------- |
+
 ### Links
 TODO
 
