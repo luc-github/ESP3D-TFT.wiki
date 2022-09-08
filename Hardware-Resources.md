@@ -7,12 +7,12 @@
 <img src="https://user-images.githubusercontent.com/51137582/188320300-39db5abb-4862-4c5c-ae45-7d72775e0688.jpg" width="400">
 
 ### Features
-* WT32-S3-WROVER-N8R2 MCU
+* [WT32-S3-WROVER-N8R2](https://github.com/luc-github/ESP3D-TFT/blob/main/references/WT32S3WROVERX-5940864.pdf) MCU
 * Built-In 8MB FLash and 2MB PSRAM
 * 480*320 3.5inch Capacitive Touch TFT ZX3D50C4832I
-* ST7796UI TFT Controller
-* FT6336 Self-Capacitive Touch Panel Controller
-* NS4168 2.5W mono class D audio power amplifier that supports I2S
+* [ST7796UI](https://github.com/luc-github/ESP3D-TFT/blob/main/references/ST7796U2_SPEC_V1.0.pdf) TFT Controller
+* [FT6336](https://github.com/luc-github/ESP3D-TFT/blob/main/references/FT6236.pdf) Self-Capacitive Touch Panel Controller
+* [NS4168](https://github.com/luc-github/ESP3D-TFT/blob/main/references/NS4168.pdf) 2.5W mono class D audio power amplifier that supports I2S
 * Micro SD / TF
 * USB C (OTG)
 
@@ -30,13 +30,13 @@ TODO
 <img src="https://user-images.githubusercontent.com/51137582/188322082-0d02720f-33c1-44fc-8009-39820fe085e2.jpg" width="400">
 
 ### Features
-* ESP-WROOM-32 / ESP32-D0WDQ6 MCU
+* [ESP-WROOM-32 / ESP32-D0WDQ6](https://github.com/luc-github/ESP3D-TFT/blob/main/references/ESP32-D0WDQ6.pdf) MCU
 * Built-In 520KB SRAM
-* Winbond 25Q32JVSIQ 32M-bit / 4M-byte SPI Flash Memory
+* [Winbond 25Q32JVSIQ](https://github.com/luc-github/ESP3D-TFT/blob/main/references/25Q32JVSSIQ.PDF) 32M-bit / 4M-byte SPI Flash Memory
 * 240*320 2.8inch Resistive Touch TFT
 * ILI9341 TFT Controller
-* XPT2046 Touch Screen Controller
-* FM8002A 2.0 Watt Audio Power Amplifier
+* [XPT2046](https://github.com/luc-github/ESP3D-TFT/blob/main/references/xpt2046-datasheet.pdf) Touch Screen Controller
+* [FM8002A](https://github.com/luc-github/ESP3D-TFT/blob/main/references/8002A.pdf) 2.0 Watt Audio Power Amplifier
 * Micro SD / TF
 * Micro USB (CH340C)
 
