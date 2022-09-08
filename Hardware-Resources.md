@@ -21,20 +21,45 @@
 | ----- | ------- | ----------- |
 |   1   |  GND    |   Ground    |
 |   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
-|   2   |  GPIO04 |             |
+|   3   |  GPIO05 |             |
+|   4   |  GPIO06 |             |
+|   5   |  GPIO07 |             |
+|   6   |  EN     |             |
+|   7   |  GPIO15 |             |
+|   8   |  GPIO16 |             |
+|   9   |  GPIO17 |             |
+|   10  |  GPIO18 |             |
+|   11  |  GPIO08 |             |
+|   12  |  GPIO03 |             |
+|   13  |  GPIO46 |             |
+|   14  |  GPIO19 |             |
+|   15  |  GPIO20 |             |
+|   16  |  GPIO09 |             |
+|   17  |  GPIO10 |   Ground    |
+|   18  |  GPIO11 |             |
+|   19  |  GPIO12 |             |
+|   20  |  GPIO13 |             |
+|   21  |  GPIO14 |             |
+|   22  |  GPIO21 |             |
+|   23  |  GPIO0  |             |
+|   24  |  GPIO47 |             |
+|   25  |  GPIO48 |             |
+|   26  |  VCC    |   +3V3      |
+|   27  |  GPIO45 |             |
+|   28  |  GPIO35 |             |
+|   29  |  GPIO36 |             |
+|   30  |  GPIO37 |             |
+|   31  |  GPIO38 |             |
+|   32  |  GPIO39 |             |
+|   33  |  RX0    |             |
+|   34  |  TX0    |             |
+|   35  |  GPIO40 |             |
+|   36  |  GND    |   Ground    |
+|   37  |  GPIO41 |             |
+|   38  |  GPIO42 |             |
+|   39  |  GPIO02 |             |
+|   40  |  GPIO01 |             |
+|   41  |  GND    |   Ground    |
 
 ### Links
 TODO
