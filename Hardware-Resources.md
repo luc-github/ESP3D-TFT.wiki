@@ -47,7 +47,7 @@
 |   26  |  VCC    |  +3V3                                    |
 |   27  |  GPIO45 |  BL_PWM (LCD Blacklight)                 |
 |   28  |  GPIO35 |  LRCK (Audio)                            |
-|   29  |  GPIO36 |  BCLK (Audio                             |
+|   29  |  GPIO36 |  BCLK (Audio)                            |
 |   30  |  GPIO37 |  DOUT (Audio)                            |
 |   31  |  GPIO38 |  SD_DO (MISO SD card)                    |
 |   32  |  GPIO39 |  SD_CLK (SD card)                        |
@@ -130,4 +130,8 @@
 |   39  |  GND    |  Ground                                  |
 
 ### Links
-TODO
+[Schematic_LCM](https://github.com/luc-github/ESP3D-TFT/blob/main/references/2.8inch_ESP32-2432S028R/5-Schematic/ESP32-2432S028-LCM.jpg)
+
+[Schematic_MCU](https://github.com/luc-github/ESP3D-TFT/blob/main/references/2.8inch_ESP32-2432S028R/5-Schematic/ESP32-2432S028-MCU.jpg)
+
+[Aliexpress](https://www.aliexpress.com/item/3256804315935867.html)
