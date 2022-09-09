@@ -65,7 +65,7 @@
 ### Links
 [Product Information](https://github.com/luc-github/ESP3D-TFT/blob/main/references/Panlee%20-%20ZX3D50CE02S-USRC-4832.pdf) (Including Schematic)
 
-[Aliexpress](https://www.aliexpress.com/item/3256804123511422.html) (WT32-SC01 Plus Version)
+[Aliexpress](https://www.aliexpress.com/item/3256804081022016.html) (WT32-SC01 Plus Version)
 
 ***
 
@@ -134,7 +134,7 @@
 
 [Schematic_MCU](https://github.com/luc-github/ESP3D-TFT/blob/main/references/2.8inch_ESP32-2432S028R/5-Schematic/ESP32-2432S028-MCU.jpg)
 
-[Aliexpress](https://www.aliexpress.com/item/3256804081022016.html)
+[Aliexpress](https://www.aliexpress.com/item/3256804315935867.html)
 
 ***
 
