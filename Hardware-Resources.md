@@ -63,8 +63,9 @@
 
 
 ### Links
-Product Information (Including Schematic)
-Purchase
+[Product Information](https://github.com/luc-github/ESP3D-TFT/blob/main/references/Panlee%20-%20ZX3D50CE02S-USRC-4832.pdf) (Including Schematic)
+
+[Aliexpress](https://www.aliexpress.com/item/3256804123511422.html) (WT32-SC01 Plus Version)
 
 ***
 
