@@ -1,0 +1,6 @@
+Features | Serial | TFT | Touch | SD | WiFi | Speaker| Notes
+---|---|---|---|---|---|---|---
+ESP32_2432S028R | ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/NA-grey) 
+ESP32_ROTRICS_DEXARM35 | ![](https://img.shields.io/badge/Serial-green) ![](https://img.shields.io/badge/Serial1-orange) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Bug-red) | ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/TBD-orange) | I have no way to test serial 1 / no cable
+ESP32S3_HMI43V3 |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/TBD-orange)
+ESP32S3_ZX3D50CE02S_USRC_4832 |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) |  ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/Ok-green) | ![](https://img.shields.io/badge/TBD-orange)
